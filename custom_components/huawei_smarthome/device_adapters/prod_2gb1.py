@@ -171,7 +171,7 @@ class Product2GB1Adapter:
                     state=lambda ctx: {
                         "native_value": _number(ctx.value("temperature", "current"))
                     },
-                    metadata={"device_class": "temperature", "state_class": "measurement", "unit": "℃"},
+                    metadata={"device_class": "temperature", "state_class": "measurement", "unit": "°C"},
                 )
             )
 
